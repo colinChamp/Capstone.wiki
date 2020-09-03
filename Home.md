@@ -1,7 +1,7 @@
 # Welcome to the Colin's Capstone wiki
 
 ## Colin
-* About
+* [About](https://github.com/colinChamp/Capstone/wiki/About)
 * Email
 
 ## Capstone Topic Ideas

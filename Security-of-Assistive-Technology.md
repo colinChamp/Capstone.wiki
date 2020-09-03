@@ -1,0 +1,5 @@
+# The Topic
+This project will analyze and critique the security controls certain assistive technologies have.
+
+## Overview
+Assistive technology is a crucial part of day to day life for many disabled people. However the more accessible an electronic is typically the less secure it becomes. For someone who relies on these technologies to function in modern society, the prospect of them being exploited is scary. This capstone intends to use established studies on the security of these devices as well as personal analysis of devices I can access. Then organizing findings in CVE style formatting to help others understand and mitigate.

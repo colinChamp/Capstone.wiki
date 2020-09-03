@@ -5,7 +5,7 @@
 * [Email](mailto:colin.seiler@mymail.champlain.edu)
 
 ## Capstone Topic Ideas
-* Tractor Hacking
-* Security of Assistive Technology
+* [Tractor Hacking](https://github.com/colinChamp/Capstone/wiki/Tractor-Hacking)
+* [Security of Assistive Technology](https://github.com/colinChamp/Capstone/wiki/Security-of-Assistive-Technology)
 
 ## Design Projects

@@ -2,7 +2,7 @@
 
 ## Colin
 * [About](https://github.com/colinChamp/Capstone/wiki/About)
-* [Email](colin.seiler@mymail.champlain.edu)
+* [Email](mailto:colin.seiler@mymail.champlain.edu)
 
 ## Capstone Topic Ideas
 * Tractor Hacking

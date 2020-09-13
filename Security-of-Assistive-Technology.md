@@ -8,3 +8,6 @@ Assistive technology is a crucial part of day to day life for many disabled peop
 * AT Devices (This includes both made for people with disabilities and others such as home assistants)
 * Wifi, Bluetooth, LAN taps
 * Encryption cracking software
+
+## Decomposition
+[Link](https://atlas.mindmup.com/2020/09/10cbb340f61611eaa95f8d7a768a8d52/free_mind_map/index.html)

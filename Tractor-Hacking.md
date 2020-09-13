@@ -8,3 +8,6 @@ As tractors mature and integrate more advanced electronics, manufacturers have d
 * A tractor (Not very feasible)
 * [A greenboard](https://tractorhacking.github.io/greenboard/)
 * [PolyCAN](https://tractorhacking.github.io/polycan/)
+
+## Decomposition
+[Link](https://atlas.mindmup.com/2020/09/b4f5bff0f61211eaa95f8d7a768a8d52/tractor_hacking/index.html)

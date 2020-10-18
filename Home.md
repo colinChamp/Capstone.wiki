@@ -9,3 +9,4 @@
 * [Security of Assistive Technology](https://github.com/colinChamp/Capstone/wiki/Security-of-Assistive-Technology)
 
 ## Design Projects
+[Project 1](https://github.com/colinChamp/Capstone/wiki/Project-1)

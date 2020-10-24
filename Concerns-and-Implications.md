@@ -1,6 +1,6 @@
 # Economic Concern
 
-Loss of Time - If I were to be able to access a tractor to potentially analyze I would be pulling it out of production. Of course being down a tractor can negatively affect a farmer and their profits by creating an inability to get work done. Additionally, if I were to somehow affect the CAN Bus there would be potential to mess up the electronics of the tractor. This would add cost for both any needed repairs and the price of parts and labor for said repairs.
+Loss of Profit - If I were to be able to access a tractor to potentially analyze I would be pulling it out of production. Of course being down a tractor can negatively affect a farmer and their profits by creating an inability to get work done. Additionally, if I were to somehow affect the CAN Bus there would be potential to mess up the electronics of the tractor. This would add cost for both any needed repairs and the price of parts and labor for said repairs.
 
 # Mitigation
 

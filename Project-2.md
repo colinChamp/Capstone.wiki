@@ -7,3 +7,5 @@ Alexa and other home assistants like it are very helpful to people with disabili
 Using the open sourced components of Amazon Alexa I plan to make my own with a raspberry pi. It has most of the functionality of a normal Alexa minus some things such as Amazon Music integration.
 ### How does it communicate?
 I first intend on looking at what it's networked communications look like. Using wireshark and a LAN tap I will capture the packets of certain requests such as "What is the weather" to better understand how they work and if anything is insecure.
+### Network Diagram
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/NetworkCapstone.png)

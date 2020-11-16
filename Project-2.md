@@ -9,3 +9,4 @@ Using the open sourced components of Amazon Alexa I plan to make my own with a r
 I first intend on looking at what it's networked communications look like. Using wireshark and a LAN tap I will capture the packets of certain requests such as "What is the weather" to better understand how they work and if anything is insecure.
 ### Documentation
 [Network](https://github.com/colinChamp/Capstone/wiki/Project-2-Network)
+[Alexa Setup](https://github.com/colinChamp/Capstone/wiki/Project-2-Alexa-Setup)

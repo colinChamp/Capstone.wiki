@@ -5,7 +5,7 @@
 * Write down IP address, mine was assigned 192.168.1.235 by DHCP
 * Start SSH server with ```sudo systemctl start sshd && sudo systemctl enable sshd```
 * Run ```sudo apt install gstreamer1.0-alsa gstreamer1.0-tools gstreamer1.0-plugins-ugly```
-* Next the swap needs to be increased to at least 1 gigabyte, I chose to make it 2
+* Next the swap needs to be increased to at least 1 gigabyte because the compiling process uses about 1.4 GB of ram and the Pi 2 only has 1GB with 100MB swap by default
 * First run ```sudo dphys-swapfile swapoff```
 * Then edit /etc/dphys-swapfile changing the value of "CONF_SWAPSIZE" like ```CONF_SWAPSIZE=1024``` for 1 GB
 * Run ```sudo dphys-swapfile setup && sudo dphys-swapfile swapon```

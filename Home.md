@@ -11,3 +11,6 @@
 ## Design Projects
 * [Project 1](https://github.com/colinChamp/Capstone/wiki/Project-1)
 * [Project 2](https://github.com/colinChamp/Capstone/wiki/Project-2)
+
+## Extra Links
+* [Background and History](https://github.com/colinChamp/Capstone/wiki/Background-and-History)

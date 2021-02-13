@@ -1,5 +1,5 @@
 # Objectives
-
+Decrypt Alexa traffic
 
 ## Tasks
 * TCPDUMP on Raspberry Pi

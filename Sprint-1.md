@@ -1,9 +1,14 @@
 # Objectives
-Decrypt Alexa traffic
+Fully capture and attempt to decrypt Alexa traffic.
 
 ## Tasks
 * TCPDUMP on Raspberry Pi
 * Curl to test TLS 1.2 decryption
-* Burp suite?
 * Change the source code to intercept keys
+* Burp suite as a proxy?
 * Dump memory?
+
+## Resources
+* https://floatingoctothorpe.uk/2017/decrypting-https-traffic-without-a-key.html
+* https://iponwire.com/ssl-tls-handshake-detailed-for-version-1-2/
+* https://wiki.wireshark.org/TLS#TLS_Decryption

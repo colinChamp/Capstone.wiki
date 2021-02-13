@@ -5,4 +5,5 @@ Decrypt Alexa traffic
 * TCPDUMP on Raspberry Pi
 * Curl to test TLS 1.2 decryption
 * Burp suite?
-* change the source code to intercept keys
+* Change the source code to intercept keys
+* Dump memory

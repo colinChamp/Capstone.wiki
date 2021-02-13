@@ -6,3 +6,6 @@
 
 ## Extra Links
 * [Background and History](https://github.com/colinChamp/Capstone/wiki/Background-and-History)
+
+## Design
+* [[Design]]

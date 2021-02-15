@@ -34,3 +34,4 @@ My issues come with that code block because they call a function from a seperate
 
 I feel like I'm really good at setting lofty goals which I can never accomplish. I don't know why I thought I would be able to magic my way through some random code. I think setting reasonable goals is a real skill I need to work on. 
 
+***

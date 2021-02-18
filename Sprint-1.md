@@ -5,6 +5,7 @@ Fully capture and attempt to decrypt Alexa traffic.
 * TCPDUMP on Raspberry Pi
 * Curl to test TLS 1.2 decryption
 * Change the source code to intercept keys
+
 Update: Code uses libcurl, meaning the original curl key dumping works
 * Burp suite as a proxy?
 * Dump memory?

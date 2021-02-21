@@ -35,3 +35,19 @@ My issues come with that code block because they call a function from a seperate
 I feel like I'm really good at setting lofty goals which I can never accomplish. I don't know why I thought I would be able to magic my way through some random code. I think setting reasonable goals is a real skill I need to work on. 
 
 ***
+# Week 4
+* What I worked on
+
+This week was a deep delve into the source code of the program to find how it connects and encrypts its traffic. In addition to this delve I looked for potential spots to dump ssl keys or otherwise change the code to read some data.
+
+* What I got done
+
+With the help of Devin I managed to track down the HTTPPost and plan out what I will inject. For now it will be a simple print to file whenever the method is called. I plan on including the time stamp to track when it is called and how many times.
+
+* Issues
+
+I struggled to find the most basic HHTPPost cpp file because I was thinking too high level in my approach. After discovering it used libcurl I just went whole hog on that rather than taking a step back to review the basics. Just like always I have some issues with scope.
+
+* Thoughts
+
+I am excited to inject some code because I have been learning C++ so being able to flex my skill a bit is very exciting. Combining that with editing the install files to compile my custom code and not from the main github repo is gonna be a fun little challenge. Here's hoping it goes smoothly.

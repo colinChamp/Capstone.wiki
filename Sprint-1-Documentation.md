@@ -31,7 +31,7 @@
 * Next we call `--insecure` to allow for the keys to be dumped
 * Next is `--ciphers` which is the TLS v1.2 keys the server is using, this can be found with the wireshark traffic we captured earlier
 
-![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl0.png)
+INSERT PHOTO
 
 * Finally is the url, specifying HTTPS
 ### Execution
@@ -43,16 +43,16 @@
 * Copy the .pcap file and the ssl_log.txt file to a machine with wireshark
 * Like before filter out SSH traffic, leaving you with something like this
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl1.png)
 
 * Next in Edit>Preferences open the Protocols drop down and select TLS
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl2.png)
 
 * As shown above select the created ssl_log.txt in the (Pre)-Master-Secret log field
 * Hit okay and see that some of the traffic has been decrypted
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl3.png)
 
 * In our case because the server does not have an index.html page we are returned a 404 as shown in packet 56
 

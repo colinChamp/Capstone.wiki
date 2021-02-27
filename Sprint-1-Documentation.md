@@ -11,12 +11,12 @@
 * Open the file with Wireshark
 * Upon opening you will notice there is a lot of data, that is because in this capture we also captured all the SSH traffic
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/TCPDump1.png)
 
 * To filter that traffic enter `ip.addr==X.X.X.X && !ip.addr==Y.Y.Y.Y` where X is your Pi's IP address and Y is your workstations
 * Hit enter, go to File>Export Specified Packets and create a new file with this filter applied
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/TCPDump2.png)
 
 
 ## Curl to test TLS 1.2 decryption
@@ -31,7 +31,7 @@ INSERT PHOTO
 * Next we call `--insecure` to allow for the keys to be dumped
 * Next is `--ciphers` which is the TLS v1.2 keys the server is using, this can be found with the wireshark traffic we captured earlier
 
-INSERT PHOTO
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl0.png)
 
 * Finally is the url, specifying HTTPS
 ### Execution

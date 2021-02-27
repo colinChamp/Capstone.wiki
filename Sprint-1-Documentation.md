@@ -88,3 +88,10 @@
 * If all went well the file should have a single snippet like this
 
 ![](https://github.com/colinChamp/Capstone/blob/master/pictures/code5.png)
+
+# Reflection
+## What got done
+For this sprint I am happy to report that I got quite a bit of work done. Not only did I capture all of ALexa's traffic but I managed to proof of concept decrypting communications with the AVS server. One thing I sitll need to look into with that is transalting the bash commands to Libcurl in C++. I also feel like I understand a lot more about how the program communicates, via HTTP GET and POST, and can leverage that. And of course successful command injection in the HttpPost.cpp file.
+
+## What I didn't do
+My original goal was to try and decrypt the traffic either buy altering the code or dumping the TLS Master-Secret keys. As it turns out that was a bit too ambitious for a 4 week sprint and I was forced to scale back. However with what I have learned this sprint I do believe I can do that next sprint.

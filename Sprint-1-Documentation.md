@@ -31,7 +31,7 @@
 * Next we call `--insecure` to allow for the keys to be dumped
 * Next is `--ciphers` which is the TLS v1.2 keys the server is using, this can be found with the wireshark traffic we captured earlier
 
-
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/curl0.png)
 
 * Finally is the url, specifying HTTPS
 ### Execution

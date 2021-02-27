@@ -57,6 +57,34 @@
 * In our case because the server does not have an index.html page we are returned a 404 as shown in packet 56
 
 ## Find where in the code it communicates
+* This section is a bit less straight forward, as I trawled through the source code to try and understand how it communicates
+* To start I looked at the `SampleApp/src/SampleApplication.cpp` file, as it is the main file which we are using to test Alexa
+* This file itself is roughly 1,900 lines of code, however by simply searching for HTTP we come across this code snippet
 
+INSERT PHOTO
+
+* Following `AVSCommon/Utils/src/LibcurlUtils/LibcurlHTTP2ConnectionFactory.cpp` we find it calls `AVSCommon/Utils/src/LibcurlUtils/LibcurlHTTP2Connection.cpp` which has the code for verifying the SSL version which is useful for later
+* That code leads us to `AVSCommon/Utils/src/LibcurlUtils/LibcurlHTTP2Request.cpp` which has the next piece of the puzzle in this code
+
+INSERT PHOTO
+
+* This snippet shows us that the communications happen via HTTP GET and HTTP POST
+* Using this information we can search the whole code for the HTTP POST code, which is found in `AVSCommon/Utils/src/LibcurlUtils/HttpPost.cpp`
+* In this code is where we will inject something
 
 ## Inject something into the code
+* This section is just a small bit of C++
+* To do this edit the respective files on your Pi
+* First we need to add `#include <iostream>` at the op of the file to allow for us to print to console
+
+INSERT PHOTO
+
+* Next in the first three `HttpPost::doPost` functions we add `std::cout << "Colin was here";` 
+
+INSERT PHOTO
+
+* Save the file and recompile the application with `sudo bash /home/pi/setup.sh /home/pi/config.json`
+* Upon a finished compilation run the program piping the output to a file with `sudo bash /home/pi/startsample.sh > /home/pi/output.txt`
+* If all went well the file should have a single snippet like this
+
+INSERT PHOTO

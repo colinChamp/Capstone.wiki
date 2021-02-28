@@ -46,8 +46,26 @@ With the help of Devin I managed to track down the HTTPPost and plan out what I 
 
 * Issues
 
-I struggled to find the most basic HHTPPost cpp file because I was thinking too high level in my approach. After discovering it used libcurl I just went whole hog on that rather than taking a step back to review the basics. Just like always I have some issues with scope.
+I struggled to find the most basic HTTPPost cpp file because I was thinking too high level in my approach. After discovering it used libcurl I just went whole hog on that rather than taking a step back to review the basics. Just like always I have some issues with scope.
 
 * Thoughts
 
 I am excited to inject some code because I have been learning C++ so being able to flex my skill a bit is very exciting. Combining that with editing the install files to compile my custom code and not from the main github repo is gonna be a fun little challenge. Here's hoping it goes smoothly.
+
+***
+# Week 5
+* What I worked on
+
+This week was patching the AVS code with a simple print to see if it would work and getting my final presentation setup
+
+* What I got done
+
+I succeeded in adding some custom code, compiling, and running it all. This marked the last part of my sprint goals so I just worked on my documentation and presentation
+
+* Issues
+
+Not a major one as per say but I left my documentation till the last minute and while I got it done and am happy with the result I should have done it sooner.
+
+* Thoughts
+
+Nothing crazy this week, looking forward to more code research but at the same time kinda dreading it. I feel bogged down by my other classes so hopefully that can get fixed soon.

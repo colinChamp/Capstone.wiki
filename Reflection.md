@@ -69,3 +69,20 @@ Not a major one as per say but I left my documentation till the last minute and 
 * Thoughts
 
 Nothing crazy this week, looking forward to more code research but at the same time kinda dreading it. I feel bogged down by my other classes so hopefully that can get fixed soon.
+***
+# Week 6
+* What I worked on
+
+This week was just general research into how programming languages network, with me both looking into C++ and Python.
+
+* What I got done
+
+Nothing too tangible, some experimental programs mostly and research. 
+
+* Issues
+
+My issue this week was time. As the semester wears on I find workload increasing while my motivation is starting to falter. 
+
+* Thoughts
+
+I guess just trying to allocate my time better and keep my motivation up. Got some strategies I'm working on and they seem to be helping so I'm gonna keep that up.

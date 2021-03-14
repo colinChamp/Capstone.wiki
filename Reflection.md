@@ -86,3 +86,20 @@ My issue this week was time. As the semester wears on I find workload increasing
 * Thoughts
 
 I guess just trying to allocate my time better and keep my motivation up. Got some strategies I'm working on and they seem to be helping so I'm gonna keep that up.
+***
+# Week 7
+* What I worked on
+
+Planning out Sprint 2 fully and starting search for where the TLS key is stored in code/memory.
+
+* What I got done
+
+Got my print 2 plan done to a point which I am satisfied. It may be a bit ambitious but I divided it into simpler tasks so it will be less daunting.
+
+* Issues
+
+Actual search for the key is slow but that's because I am still learning the code.
+
+* Thoughts
+
+I might just dump where I suspect the keys are as recompiling the program isn't too much of hassle since cmake only recompiles changed files. Then try what I think are the keys with session wireshark traffic and see if it works.

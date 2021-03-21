@@ -28,5 +28,21 @@ Alright so obviously the ease of this is a huge security hole. Because if you ha
 * Have this event run a scriptlet to either shutdown the system, disable network access, or really any other measure to prevent possible compromise.
  
 ## Observe normal Alexa traffic decrypted
+### General observations
+* Data streams are either 416 or 448 bytes in length.
+* POST headers contain a few things
+    - method: POST
+    - path: /v20160207/events
+    - scheme: https
+    - authority: alexa.na.gateway.devices.a2z.com
+    - accept: \*/\*
+    - authorization: Bearer Atza |API REFRESH TOKEN
+    - content-type: multipart/form-data; boundary=WhooHooZeerOoonie!
+* My one request was what time is it
+    - That voice request response was handled by data stream 1 rather than data stream 27 which was the current active one.
+    - Stream 29 was created to handle my request of "What time is it", sending a request for the time in Vancouver
+    - Stream 27 appears to handle the speech synthesis specifically, activating when listening and when sending data to be said
+![](https://github.com/colinChamp/Capstone/blob/master/pictures/Stream27.png)
+    - After that stream 33, 35, and 37 were created seemingly to confirm the speech synthesis worked
 
 ## Observe Alexa traffic being left alone

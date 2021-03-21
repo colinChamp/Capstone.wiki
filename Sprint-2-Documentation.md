@@ -46,3 +46,11 @@ Alright so obviously the ease of this is a huge security hole. Because if you ha
     - After that stream 33, 35, and 37 were created seemingly to confirm the speech synthesis worked
 
 ## Observe Alexa traffic being left alone
+Heads up: I forgot to run `export SSLKEYLOGFILE=keyfile.txt` for this session so the data I'm working with is encrypted still.
+### What does it do while idle?
+Nothing really, the process on the local machine waits for the wakeup word. Network traffic is pretty much just keepalives, DNS refreshes, and TLS refreshes.
+* TCP keep alive - about 5 minutes 
+* DNS - also about 5 minutes inbetween, which seems excessive to me
+* TLS - about 15 minutes
+
+So besides making a decent amount of network noise Alexa appeared idle and did not send unnecessary data. However I can only speak for the open sourced ones as the Amazon made devices may behave differently.

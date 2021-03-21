@@ -103,3 +103,29 @@ Actual search for the key is slow but that's because I am still learning the cod
 * Thoughts
 
 I might just dump where I suspect the keys are as recompiling the program isn't too much of hassle since cmake only recompiles changed files. Then try what I think are the keys with session wireshark traffic and see if it works.
+***
+# Week 8
+* What got done
+This sprint was felt short to me although I don't know if that is the case or if its just a feeling I have. Despite this I got all of my stated goals done which is awesome. From finding a way to decrypt Alexa traffic to actual seeing what it's all about.
+* TLS Keys
+By far the hardest part of this sprint with the easiest solution was finding out how to get the TLS keys from each Alexa session. As it turns out it was easy as creating an environment variable. But that's not where I started looking. I spent most of my time in LibcurlUtils.cpp the file that handles the creation of curl requests for the Alexa program. However, despite having no luck in the code I did learn more about it in general. For example, for each request 5 curl settings are set.
+
+1. CURL_SSLVERSION_TLSv1_2
+2. CURL_HTTP_VERSION_2_0
+3. CURLUSESSL_ALL
+4. CURLOPT_SSL_VERIFYPEER
+5. CURLOPT_SSL_VERIFYHOST
+
+What this told me was that curl is using TLS 1.2, as I knew from my previous wireshark captures. Curl uses HTTP 2.0 which was new information as it would normally be encrypted. It uses verify peer/host model of connection, meaning that using the built in certificates on the system to confirm whether a SSL cert is valid. I also learned that during startup of the app before any wake words are made there are 4 calls to curl. Yet despite all this information I found of that SSLKEYLOGFILE is enabled by default in curl so by simply setting an environment variable I can get the keys. As mentioned before the ease of this is a fairly large security hole so I covered what to do to fix it.
+
+* Reading the traffic
+This was a bit less interesting than decrypting the traffic but important nonetheless. There are a few things I learned from analyzing this traffic however.
+1. Alexa does not send extra traffic before woken up
+2. Alexa events are sent in json format
+3. Voice processing/sysnthesizing data is handled seperately from information from the requests, e.g. Alexa telling me the time will have two network streams, one for the speech synthesis, and one for the actual time.
+4. One of the data boundaries is WhooHooZeerOoonie! which I just thought was funny as other packets use abcde123
+
+However besides Alexa refreshing DNS every five minutes I didn't really see anything too crazy from the traffic, just traffic only when needed.
+
+* What I didn't do
+While I technically got all of my objectives done for this sprint I would have liked more time to capture and analyze traffic, as it took me an embarrassingly long amount of time to be able to decrypt it. I think a more through breakdown of the traffic will be a part of my next sprint along with a hardening guide to prevent attackers from being able to decrypt it.

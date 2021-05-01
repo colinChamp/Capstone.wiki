@@ -133,3 +133,12 @@ However besides Alexa refreshing DNS every five minutes I didn't really see anyt
 * What I didn't do
 
 While I technically got all of my objectives done for this sprint I would have liked more time to capture and analyze traffic, as it took me an embarrassingly long amount of time to be able to decrypt it. I think a more through breakdown of the traffic will be a part of my next sprint along with a hardening guide to prevent attackers from being able to decrypt it.
+***
+# Week 13-15
+* What I worked on
+
+* What I got done
+
+* What I didn't do
+
+

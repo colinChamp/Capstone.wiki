@@ -137,8 +137,12 @@ While I technically got all of my objectives done for this sprint I would have l
 # Week 13-15
 * What I worked on
 
+In this section I pretty much just orgnaized my thoughts and got stuff ready for my final presentation of my topic.
+
 * What I got done
+
+I got a basic presentation done, at time of writing I am still working on the demo but that should be done soon.
 
 * What I didn't do
 
-
+Nothing :smile:.
